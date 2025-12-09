@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial,sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+header{
+    background-color: red;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 24px;
+}
+
+main{
+    display: flex;
+    flex: 1;
+}
+
+nav {
+    flex: 1;
+    background-color: gray;
+    padding: 20px;
+
+}
+
+article {
+    flex: 2;
+    background-color: whitesmoke;
+    padding: 20px;
+}
+
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+}
+
+footer {
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+}

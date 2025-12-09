@@ -1,0 +1,89 @@
+ body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background-color: #93d9e9; 
+      color: #222;
+    }
+
+   
+    header {
+      background-color: salmon; 
+      color: #222;
+      padding: 24px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 1.25rem;
+    
+    }
+
+    .contenedor {
+        
+      max-width: 1200px;     
+      margin: 0 auto;         
+      padding: 24px;
+      display: grid;      
+      gap: 24px;              
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    
+    }
+
+    .caja {
+      background: #fff;
+      border-radius: 16px;     
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+      min-height: 480px;     
+      padding: 24px;
+      display: flex;          
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;     
+      text-align: center;
+      justify-content: space-between;
+    }
+  
+    .caja p {
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .header1 {
+      
+        background-color: salmon;
+       ;
+
+    }
+
+    
+
+    .interior2{
+        font-size: medium;
+        align-items: center;
+    }
+    .interior1{
+         font-size: medium;
+         align-items: center;
+         
+    }
+
+    .interior3{
+        font-size: medium;
+         align-items: center;
+    }
+
+    .boton1{
+        font-size: medium;
+         position: relative; top: 170px;
+    }
+
+    .boton2{
+         font-size: medium;
+          position: relative; top: 160px;
+    }
+
+    .boton3{
+         font-size: medium;
+         position: relative; top: 145px; 
+    }
+
+
+
